@@ -1,0 +1,9 @@
+Welcome to the it2-class01-idehara wiki!
+
+
+# Welcome to goemonn
+
+# メンバー
+* 21311227 長岡葉月
+* 21311147 澤邊翔太
+* 
