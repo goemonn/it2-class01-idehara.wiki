@@ -5,5 +5,5 @@ Welcome to the it2-class01-idehara wiki!
 
 # メンバー
 * 21311227 長岡葉月
-* 21311147 澤邊翔太
+* 21311147 澤邉翔太
 * 
